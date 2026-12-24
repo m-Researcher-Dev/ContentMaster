@@ -21,7 +21,9 @@
 
 ## 🇬🇧 Overview
 
-ContentMaster is a Rubika channel-management and content workflow bot. It combines AI-assisted writing and image-generation workflows with channel administration, user quotas, subscriptions, and payment receipt review.
+ContentMaster is a Rubika channel-management and content workflow project. It combines AI-assisted writing and image-generation workflows with channel administration, user quotas, subscriptions, and payment receipt review.
+
+> **Repository note:** This public repository currently provides the project overview and documentation; it does not contain the application source code.
 
 ### ✨ Key Features
 
