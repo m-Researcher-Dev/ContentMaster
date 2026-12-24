@@ -116,3 +116,10 @@ Python، asyncio، rubpy، SQLite و APIهای سازگار با OpenAI.
 *Create better content. Manage channels with less friction.*
 
 </div>
+
+
+---
+
+## License
+
+No open-source license is currently provided in this repository. Please contact the author before reusing, modifying, or redistributing the project.
