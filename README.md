@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/contentmaster-banner.svg" alt="ContentMaster project banner" width="100%">
+
+</div>
+
+<div align="center">
+
 # 🤖 ContentMaster
 
 **AI-assisted content creation and channel management for Rubika.**
